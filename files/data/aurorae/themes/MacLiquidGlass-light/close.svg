@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="26" viewBox="0 0 158 26">
+  <defs>
+    <linearGradient id="gem-active" x1="0" y1="1.5" x2="0" y2="16.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff655d"/>
+      <stop offset="1" stop-color="#ff534b"/>
+    </linearGradient>
+    <linearGradient id="gem-inactive" x1="0" y1="1.5" x2="0" y2="16.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dfe3ea"/>
+      <stop offset="1" stop-color="#cfd5df"/>
+    </linearGradient>
+  </defs>
+  <g id="active-center" transform="translate(4,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-active)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#df413a" stroke-width="0.75" stroke-opacity="0.85"/></g>
+  <g id="hover-center" transform="translate(26,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-active)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#df413a" stroke-width="0.75" stroke-opacity="0.85"/><path d="M 5.9,5.9 L 12.1,12.1 M 12.1,5.9 L 5.9,12.1" stroke="#520705" stroke-width="1.65" stroke-linecap="round" opacity="0.82"/></g>
+  <g id="pressed-center" transform="translate(48,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-active)"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#df413a" stroke-width="0.75" stroke-opacity="0.85"/><circle cx="9" cy="9" r="7.5" fill="#000000" fill-opacity="0.14"/><path d="M 5.9,5.9 L 12.1,12.1 M 12.1,5.9 L 5.9,12.1" stroke="#520705" stroke-width="1.65" stroke-linecap="round" opacity="0.82"/></g>
+  <g id="inactive-center" transform="translate(70,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-inactive)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#b8bfc9" stroke-width="0.75" stroke-opacity="0.85"/></g>
+  <g id="hover-inactive-center" transform="translate(92,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-active)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#df413a" stroke-width="0.75" stroke-opacity="0.85"/><path d="M 5.9,5.9 L 12.1,12.1 M 12.1,5.9 L 5.9,12.1" stroke="#520705" stroke-width="1.65" stroke-linecap="round" opacity="0.82"/></g>
+  <g id="deactivated-center" transform="translate(114,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-inactive)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#b8bfc9" stroke-width="0.75" stroke-opacity="0.85"/></g>
+  <g id="deactivated-inactive-center" transform="translate(136,4)"><rect width="18" height="18" fill="none"/><circle cx="9" cy="9" r="7.5" fill="url(#gem-inactive)"/><ellipse cx="9" cy="5.2" rx="4.0" ry="1.65" fill="#ffffff" fill-opacity="0.26"/><circle cx="9" cy="9" r="7.12" fill="none" stroke="#b8bfc9" stroke-width="0.75" stroke-opacity="0.85"/></g>
+</svg>

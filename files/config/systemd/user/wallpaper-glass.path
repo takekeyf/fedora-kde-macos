@@ -1,0 +1,10 @@
+[Unit]
+Description=Trigger adaptive Liquid Glass immediately when Plasma wallpaper changes
+PartOf=graphical-session.target
+
+[Path]
+PathModified=%E/plasma-org.kde.plasma.desktop-appletsrc
+Unit=wallpaper-glass.service
+
+[Install]
+WantedBy=graphical-session.target

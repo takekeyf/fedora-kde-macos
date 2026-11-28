@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "MacLiquidGlass-light",
+    "Name": "Mac Liquid Glass Light",
+    "Description": "Refined macOS Sequoia/Tahoe frosted Liquid Glass titlebar with G2 squircle corners and traffic-light gems",
+    "Version": "1.0",
+    "License": "GPL"
+  }
+}

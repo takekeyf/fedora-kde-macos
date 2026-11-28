@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "local.v06.activeapp",
+    "Name": "Active Application",
+    "Description": "Displays the active application's name",
+    "Icon": "preferences-desktop",
+    "Category": "Windows and Tasks",
+    "Version": "1.0"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

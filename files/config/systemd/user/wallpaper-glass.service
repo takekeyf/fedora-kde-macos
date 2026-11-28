@@ -1,0 +1,8 @@
+[Unit]
+Description=Match Plasma glass to the current wallpaper
+After=plasma-plasmashell.service
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/wallpaper-glass

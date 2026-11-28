@@ -1,0 +1,11 @@
+[Unit]
+Description=Check wallpaper brightness during the Plasma session
+PartOf=graphical-session.target
+
+[Timer]
+OnActiveSec=3s
+OnUnitInactiveSec=30s
+AccuracySec=2s
+
+[Install]
+WantedBy=graphical-session.target

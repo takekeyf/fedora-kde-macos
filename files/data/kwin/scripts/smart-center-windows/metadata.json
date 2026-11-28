@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Local macOS Customizer"
+            }
+        ],
+        "Description": "Open normal application windows at a consistent comfortable size with generous margins around top bar and bottom dock, centered on screen.",
+        "Icon": "preferences-system-windows",
+        "Id": "smart-center-windows",
+        "License": "GPL-2.0-or-later",
+        "Name": "Smart Centered Initial Window Size",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "javascript"
+}
