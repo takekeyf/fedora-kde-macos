@@ -24,7 +24,7 @@ UNITS = ('wallpaper-glass.path', 'wallpaper-glass.timer')
 PACKAGE_DIRS = (
     'data/plasma/desktoptheme/FedoraGlass-dark', 'data/plasma/desktoptheme/FedoraGlass-light',
     'data/aurorae/themes/MacLiquidGlass-light', 'data/plasma/plasmoids/local.v06.activeapp',
-    'data/kwin/scripts/smart-center-windows',
+    'data/kwin/scripts/smart-center-windows', 'data/ksysguard/sensorfaces/local.netspeed.compact',
 )
 
 

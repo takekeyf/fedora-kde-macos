@@ -5,11 +5,15 @@
     var layouts = [
         {edge: 'top', height: 34, length: 'fill', widgets: [
             'local.v06.activeapp', shortName + 'panelspacer', shortName + 'digitalclock',
-            shortName + 'panelspacer', shortName + 'systemtray']},
+            shortName + 'panelspacer', shortName + 'systemmonitor.net', shortName + 'systemtray']},
         {edge: 'bottom', height: 68, length: 'fit', widgets: [
             shortName + 'kickoff', shortName + 'icontasks']}
     ];
     var settings = {};
+    settings[shortName + 'systemmonitor.net'] = {
+        Appearance: {chartFace: 'local.netspeed.compact'},
+        SensorLabels: {'network/all/download': '↓', 'network/all/upload': '↑'}
+    };
     settings[shortName + 'digitalclock'] = {Appearance: {
         autoFontAndSize: false, dateDisplayFormat: 'BesideTime', fontFamily: 'Maple Mono NF CN',
         fontSize: 10, fontWeight: 500, showDate: true}};
