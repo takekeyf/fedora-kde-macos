@@ -142,7 +142,24 @@ def apply_kwin_glass_profile(profile: dict) -> bool:
     return changed
 
 
+def ensure_session_blur():
+    effects = ("qdbus-qt6", "org.kde.KWin", "/Effects")
+    interface = "org.kde.kwin.Effects."
+    loaded = command(*effects, interface + "loadedEffects").splitlines()
+    if "glass" in loaded or "blur" in loaded:
+        return
+    if command("kreadconfig6", "--file", "kwinrc", "--group", "Plugins",
+               "--key", "glassEnabled").lower() != "true":
+        return
+    # An incompatible Glass build can remain installed after a KWin update.
+    # Load native blur for this session, keeping the preferred plugin configured.
+    if command(*effects, interface + "isEffectSupported", "glass") == "false":
+        if command(*effects, interface + "loadEffect", "blur") == "true":
+            print("KWin Glass unavailable; loaded native blur for this session", flush=True)
+
+
 def main():
+    ensure_session_blur()
     top, bot, overall = sample_wallpaper_luminance()
     # Top bar carries text/clock/tray icons, so weight top strip strongly for light/dark text choice
     text_level = (2.0 * top + bot + overall) / 4.0

@@ -96,7 +96,7 @@ systemctl --user is-active wallpaper-glass.path wallpaper-glass.timer
 qdbus-qt6 org.kde.KWin /Effects org.kde.kwin.Effects.isEffectLoaded glass
 ```
 
-图标应为 `MacTahoe-light`，装饰应为 `__aurorae__svg__MacLiquidGlass-light`。使用 Glass 的模式下，两项服务应为 `active`，最后一条应返回 `true`。若为 `false`，先核对插件与 KWin 版本，或从文字控制台运行 `python3 restore.py apply` 启用原生模糊。自适应状态可用 `journalctl --user -u wallpaper-glass.service -n 15` 查看。没有名为 `qdbus-qt6` 的发行版用 `qdbus6` 或 Qt 6 自带的 qdbus。
+图标应为 `MacTahoe-light`，装饰应为 `__aurorae__svg__MacLiquidGlass-light`。使用 Glass 的模式下，两项服务应为 `active`，最后一条应返回 `true`。若为 `false` 且 KWin 报告不支持 Glass，自适应服务会在当前会话加载原生模糊。可用同一条查询命令把 `glass` 换成 `blur` 核对。要恢复折射与边缘光，请升级到与当前 KWin 匹配的 Glass 插件，再重新登录。自适应状态可用 `journalctl --user -u wallpaper-glass.service -n 15` 查看。没有名为 `qdbus-qt6` 的发行版用 `qdbus6` 或 Qt 6 自带的 qdbus。
 
 每次写入前的备份位于 `${XDG_STATE_HOME:-$HOME/.local/state}/fedora-kde-macos/backups/`。要撤销，先退出图形会话，从文字控制台按时间倒序回滚。先恢复面板备份，再恢复外观备份。命令参数用前面打印的实际编号。
 
